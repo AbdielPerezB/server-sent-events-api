@@ -1,0 +1,109 @@
+{
+    "es_documento_legal": true,
+    "area_legal": "mercantil",
+    "tipo_documento": "demanda",
+    "fase_procesal": "demanda_inicial",
+    "partes_involucradas": {},
+    "pretension_principal": "Se condene a JOSE GATELL TORRES, como deudor principal, y a CLARA DEL VALLE VELEZ, como aval, al pago de $100,000.00 por concepto de suerte principal derivada de un pagaré suscrito el 23 de noviembre de 2023, más intereses moratorios, gastos y costas.",
+    "pretensiones_secundarias": [
+        "Pago de intereses moratorios calculados conforme a la TEPP y parámetros de la Jurisprudencia 1a./J. 57/2016 (10a.), usando como referente el CAT.",
+        "Pago de gastos y costas del juicio.",
+        "Dictado de auto de exequendo con requerimiento de pago al emplazar y embargo de bienes suficientes.",
+        "Sentencia de trance y remate de los bienes embargados para cubrir lo reclamado."
+    ],
+    "hechos_clave": [
+        "El actor se ostenta como beneficiario del documento fundatorio de la acción y señala RFC PPJ790310L1.",
+        "El 23 de noviembre de 2023 JOSE GATELL TORRES suscribió un pagaré a favor del actor por $100,000.00.",
+        "Según la demanda, no se plasmó fecha de vencimiento en el pagaré y se pactó verbalmente su pago en un par de meses, por lo que el actor lo considera pagadero a la vista.",
+        "En el mismo acto CLARA DEL VALLE VELEZ firmó como aval del pagaré.",
+        "El 04 de abril de 2024 el actor requirió personalmente el pago al deudor y éste se negó.",
+        "La demanda afirma que hubo requerimientos posteriores los días 15 de cada mes en el domicilio ubicado en Ave. Juárez núm. 73, Municipio de Zapata, Morelos, con respuestas negativas."
+    ],
+    "articulos_citados_en_doc": [
+        "Artículo 1069 Código de Comercio",
+        "Artículo 79 Ley General de Títulos y Operaciones de Crédito",
+        "Artículo 170 Ley General de Títulos y Operaciones de Crédito",
+        "Artículo 171 Ley General de Títulos y Operaciones de Crédito",
+        "Artículo 174 Ley General de Títulos y Operaciones de Crédito",
+        "Artículo 104 fracción I CPEUM",
+        "Artículo 48 Ley Orgánica del Poder Judicial de la Federación",
+        "Artículo 53 fracción I Ley Orgánica del Poder Judicial de la Federación",
+        "Artículo 1049 Código de Comercio",
+        "Artículo 1054 Código de Comercio",
+        "Artículo 1055 Código de Comercio",
+        "Artículo 1063 Código de Comercio",
+        "Artículo 1090 Código de Comercio",
+        "Artículo 1092 Código de Comercio",
+        "Artículo 1094 fracción I Código de Comercio",
+        "Artículo 1056 Código de Comercio",
+        "Artículo 1061 Código de Comercio",
+        "Artículo 29 Ley General de Títulos y Operaciones de Crédito",
+        "Artículo 35 Ley General de Títulos y Operaciones de Crédito",
+        "Artículo 1 Código de Comercio",
+        "Artículo 2 Código de Comercio",
+        "Artículo 75 fracción XXIV Código de Comercio",
+        "Artículo 1064 Código de Comercio",
+        "Artículo 1065 Código de Comercio",
+        "Artículo 1066 Código de Comercio",
+        "Artículo 1067 Código de Comercio",
+        "Artículo 1068 Código de Comercio"
+    ],
+    "tesis_y_jurisprudencias_citadas_en_doc": [
+        "Jurisprudencia 1a./J. 57/2016 (10a.)",
+        "Jurisprudencia 1a./J. 17/2010"
+    ],
+    "problemas_detectados": [
+        "Existe una contradicción cronológica grave: la demanda se firma en 'Ciudad de Cuernavaca, a 26 de mayo de 2020', pero los hechos narrados refieren un pagaré de 23 de noviembre de 2023 y requerimientos de 2024.",
+        "La designación del órgano jurisdiccional es imprecisa o incorrecta para un juicio ejecutivo mercantil: se dirige al 'Juez de Distrito en Materia de Amparo Civil, Administrativo y del Trabajo y Juicios Federales', no a un órgano claramente identificado para conocer de la materia mercantil elegida.",
+        "No se citan los artículos procesales específicos del juicio ejecutivo mercantil sobre procedencia, requerimiento de pago y embargo inicial.",
+        "La fecha de vencimiento del pagaré no está determinada en el escrito; se usa la expresión ambigua 'en un par de meses'.",
+        "Los requerimientos de pago posteriores se describen de forma vaga como 'los días 15 de cada mes', sin precisar meses, número exacto de requerimientos ni fechas completas.",
+        "Hay inconsistencia de persona/género: el actor comparece como 'el suscrito', pero después afirma que los requerimientos fueron realizados 'por la suscrita'.",
+        "La pretensión de intereses moratorios no aclara si la tasa fue pactada en el pagaré; se solicita que el juzgador la determine con TEPP/CAT, lo que puede generar objeciones de congruencia y cuantificación.",
+        "La referencia a 'su señora esposa' es innecesaria para la calidad jurídica de aval y agrega información no indispensable.",
+        "Errores de ortografía, acentuación o redacción detectados: 'cedulas' por 'cédulas', 'prosecucion' por 'prosecución', 'liquida' por 'líquida', 'exhigible' por 'exigible', 'señoria'/'señoría' sin uniformidad por 'Señoría', 'articulos' por 'artículos', 'nación' por 'Nación' en el nombre oficial, y uso arcaizante de 'exeqüendo'.",
+        "Hay redundancia de redacción en autorizaciones y facultades, por ejemplo la repetición de 'recibir todo tipo de notificaciones'."
+    ],
+    "jurisdiccion": "mixta",
+    "tribunal_competente": "Juzgado de Distrito en el Estado de Morelos",
+    "entidad_federativa": "Morelos",
+    "urgencia": "baja",
+    "plazos_detectados": [
+        "23 de noviembre de 2023 — fecha de suscripción del pagaré.",
+        "En un par de meses — plazo de pago referido en los hechos, sin fecha exacta.",
+        "04 de abril del año 2024 — fecha del requerimiento personal de pago.",
+        "Los días 15 de cada mes — requerimientos posteriores de pago sin precisar meses.",
+        "Quince de febrero del dos mil trece — fecha de publicación del acuerdo 3/2013 citado.",
+        "26 de mayo de 2020 — fecha asentada al final de la demanda, incongruente con los hechos narrados."
+    ],
+    "confianza_clasificacion": 0.84,
+    "razon_baja_confianza": "El documento es legible y la materia mercantil es clara, pero existe una contradicción grave de fechas y una designación imprecisa del órgano jurisdiccional.",
+    "comentarios": "Demanda de juicio ejecutivo mercantil por pagaré; el promovente elige fuero federal dentro de un esquema de jurisdicción concurrente.",
+    "es_legible": true,
+    "subarea": "juicio ejecutivo mercantil por pagaré",
+    "articulos_faltantes_sugeridos": [
+        "Art. 1391 Código de Comercio — fundamenta la procedencia de la vía ejecutiva mercantil con base en título ejecutivo.",
+        "Art. 1392 Código de Comercio — regula el requerimiento de pago, embargo y emplazamiento solicitados en el petitorio.",
+        "Art. 1394 Código de Comercio — sustenta el mandamiento de ejecución y las medidas iniciales del juicio."
+    ],
+    "normas_sugeridas": [
+        "Ley General de Títulos y Operaciones de Crédito",
+        "Ley Orgánica del Poder Judicial de la Federación"
+    ],
+    "sugerencias_de_mejora": [
+        "Corregir la fecha final de firma/protesta para que sea consistente con los hechos; verificar si debía asentarse 26 de mayo de 2024 en lugar de 2020.",
+        "Precisar el órgano jurisdiccional elegido y dirigir la demanda al juzgado competente en materia mercantil/civil federal del Estado de Morelos, evitando referirse a un órgano de amparo si no corresponde.",
+        "Agregar el fundamento procesal específico del juicio ejecutivo mercantil, incluyendo los artículos sobre procedencia, requerimiento de pago, embargo y emplazamiento.",
+        "Precisar de manera expresa la fecha de vencimiento del pagaré o reforzar la argumentación de por qué debe considerarse pagadero a la vista.",
+        "Identificar cada requerimiento extrajudicial con fecha completa y, de ser posible, circunstancias de modo y lugar para robustecer el incumplimiento.",
+        "Sustituir 'por la suscrita' por 'por el suscrito' para mantener congruencia con la comparecencia del actor.",
+        "Aclarar si el pagaré pactó intereses moratorios; si no los pactó, justificar de manera más precisa la metodología y el fundamento para su cuantificación judicial.",
+        "Eliminar la referencia personal a 'su señora esposa' y dejar únicamente la calidad jurídica de 'aval'.",
+        "Corregir las voces 'cédulas', 'prosecución', 'líquida', 'exigible', 'Señoría', 'artículos', 'Nación' y sustituir 'exeqüendo' por 'exequendo' si se busca redacción actualizada.",
+        "Depurar la sección de autorizados para eliminar repeticiones y dejar una sola mención clara de las facultades conferidas."
+    ],
+    "institucion_origen": "Particular — JUAN PEREZ PEREZ",
+    "codigos_aplicables": [
+        "Código de comercio"
+    ]
+}

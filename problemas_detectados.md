@@ -1,0 +1,5 @@
+## El problema más serio con amparos:
+Un amparo tiene una estructura técnica muy específica — conceptos de violación, actos reclamados, autoridades responsables, derechos fundamentales — y la jurisprudencia aplicable cambia frecuentemente. Para amparos necesitas sí o sí el scraper del Semanario Judicial, no solo el RAG estático. (Posible fase 2 después del MVP)
+
+## Problema con el léxico legal mexicano para los embeddings:
+Los documentos legales mexicanos tienen muchísimos regionalismos y términos muy específicos del sistema jurídico nacional — "amparo en revisión", "recurso de queja", "toca", "autos para mejor proveer", "exhorto". **Los modelos de embedding entrenados principalmente en inglés van a entender mal estos términos** en contextos de búsqueda semántica. Una buena opción es usar **Cohere embed-multilingual-v3.0** o en su defecto los **embeddings de Jina AI para español legal**. La diferencia en calidad de retrieval es notable.
