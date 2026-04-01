@@ -21,7 +21,6 @@ class ClasificacionDocumento:
     # "laboral" -> Ley federal del trabajo, Ley Federal de los Trabajadores al Servicio del Estado Reglamentaria del Apartado B) del Artículo 123 Constitucional
     # "penal" -> Código penal federal, código nacional de procedimeitnos penales
     # "fiscal" -> miscelánea fiscal, codigo fiscal de la federación, ley de concursos mercantiles
-    # "administrativo" | "constitucional" | "mixto"
     # "migración" -> Ley de migración 
 
     subarea: str
@@ -63,8 +62,6 @@ class ClasificacionDocumento:
 
     tesis_y_jurisprudencias_citadas_en_doc: list[str]
     
-    articulos_faltantes_sugeridos: list[str]
-
     normas_sugeridas: list[str]
 
     problemas_detectados: list[str]

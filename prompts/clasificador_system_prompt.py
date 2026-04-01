@@ -119,10 +119,6 @@ Si hay múltiples actores o demandados, usa listas.
 
 **tesis_y_jurisprudencias_citadas_en_doc**: lista SOLO las tesis y jurisprudencias que el documento TEXTUALMENTE menciona. Por ejemplo: `"Tesis: 1a. XXX/2024 registro 267838"`, `"Jurisprudencia: 2a. XXX/2024 registro 87942039"`. No inferir, no agregar. Siempre incluye el número de registro
 
-**articulos_faltantes_sugeridos**: Articulos que SUGIERES deberían citarse según el tipo de documento, área legal, pretensión y hechos. Solo sugiere artículos que sean altamente relevantes y que normalmente se esperarían en un documento de esa naturaleza. No escribas el artículo completo, solo el número y la ley. Justifica brevemente cada sugerencia con un guion. Ejemplos:
-- `"Art. 50 LFT — indemnización constitucional aplicable a antiguedad mayor a 15 años"`
-- `"Art. 14 CPEUM — garantía de audiencia, fundamento de la formalidad del despido"`
-
 **normas_sugeridas**: Normas o cuerpos normativos que SUGIERES deberían aplicarse y que no esten aún en `codigos_aplicables`. Por ejemplo: `"Código Civil para el Estado de Jalisco"`, `"Ley Federal del Trabajo"`, `"Código Fiscal de la Federación"`.
 Limítate a 1-2 normas relevantes. No hagas un listado exhaustivo
 
