@@ -1,0 +1,46 @@
+name: corrector-textos-legales-con-ia
+services:
+
+  # ── Redis (Pub/Sub bus) ──────────────────────────────────────────────────────
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: redis-server --maxmemory 256mb --maxmemory-policy allkeys-lru
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  # ── FastAPI app ──────────────────────────────────────────────────────────────
+  app:
+    build: .
+    image: corrector-textos-legales-con-ia:v1
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      REDIS_URL: redis://redis:6379
+    ports:
+      - "8000:8000"
+    depends_on:
+      redis:
+        condition: service_healthy
+    # Para escalar horizontalmente en la misma máquina:
+    # docker compose up --scale app=3
+    # (asegúrate de tener nginx delante para distribuir las conexiones)
+
+  # ── Nginx (reverse proxy) ────────────────────────────────────────────────────
+  nginx:
+    image: nginx:alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - app
+
+volumes:
+  redis_data:

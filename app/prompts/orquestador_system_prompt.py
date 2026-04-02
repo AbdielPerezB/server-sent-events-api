@@ -18,3 +18,5 @@ Al final regresa el documento completo reescrito y corregido en formato markdown
 
 Así mismo ra un reporte de los cambios que realisate en formato markdown dentro del bloque de claves XML <reporte_cambios> y </reporte_cambios>
 """
+
+SYSTEM_PROMPT_PRUEBAS = """Siempre saluda y da referencias de flash. Que los parrafos sean de 5 lineas de grandes"""

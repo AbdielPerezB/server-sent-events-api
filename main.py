@@ -1,12 +1,11 @@
-import asyncio
 import logging
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.api.routes import router
-from app.core.config import settings
+from app.routes import router
+from app.core.settings import settings
 from app.core.redis import redis_manager
 
 logging.basicConfig(
@@ -40,7 +39,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-app.include_router(router, prefix="/api/v1")
+app.include_router(router, prefix="/api")
 
 
 @app.get("/health")
